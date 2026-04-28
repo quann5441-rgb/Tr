@@ -1,0 +1,409 @@
+{
+  "metadata": {
+    "author": "Moleys",
+    "description": "🧐"
+  },
+  "data": [
+    {
+      "name": "trxsme",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/trxsme/plugin.zip",
+      "version": 1,
+      "source": "https://www.trxs.me",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/trxsme/icon.png",
+      "description": "Đọc truyện trên trang https://trxs.me",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "biqugeabc",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/biqugeabc/plugin.zip",
+      "version": 5,
+      "source": "https://www.biqugeabc.com",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/biqugeabc/icon.png",
+      "description": "Đọc truyện trên trang https://www.biqugeabc.com",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "uuksorg",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/uuksorg/plugin.zip",
+      "version": 1,
+      "source": "http://www.uuks.org",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/uuksorg/icon.png",
+      "description": "Đọc truyện trên trang http://www.uuks.org",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "wenku8 📖🔑",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/wenku8/plugin.zip",
+      "version": 7,
+      "source": "http://www.wenku8.net/index.php",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/wenku8/icon.png",
+      "description": "Đọc truyện trên trang http://www.wenku8.net",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+
+    {
+      "name": "mengyuanshucheng",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/mengyuanshucheng/plugin.zip",
+      "version": 3,
+      "source": "https://www.mengyuanshuchengcn.com/",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/mengyuanshucheng/icon.png",
+      "description": "Đọc truyện trên trang https://www.mengyuanshuchengcn.com",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+
+    {
+      "name": "tongrenguan",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/tongrenquan/plugin.zip",
+      "version": 1,
+      "source": " https://tongrenguan.cc/",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/tongrenquan/icon.png",
+      "description": "Đọc truyện trên trang http://www.tongrenquan.org",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+
+    {
+      "name": "bixiange",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/bixiange/plugin.zip",
+      "version": 5,
+      "source": "http://bixiange.top",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/bixiange/icon.png",
+      "description": "Đọc truyện trên trang http://www.bixiange.top",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "ijjxs",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/ijjxs/plugin.zip",
+      "version": 1,
+      "source": "http://www.ijjxs.com",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/ijjxs/icon.png",
+      "description": "Đọc truyện trên trang http://www.ijjxs.com",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+
+    {
+      "name": "nhasachmienphi 📚",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/nhasachmienphi/plugin.zip",
+      "version": 4,
+      "source": "http://nhasachmienphi.com",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/nhasachmienphi/icon.png",
+      "description": "Đọc truyện trên trang http://nhasachmienphi.com",
+      "type": "novel",
+      "locale": "vi-VN"
+    },
+    {
+      "name": "qbtr",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/qbtr/plugin.zip",
+      "version": 1,
+      "source": "https://www.qbtr.cc",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/qbtr/icon.png",
+      "description": "Đọc truyện trên trang https://www.qbtr.cc",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "ffxs8",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/ffxs8/plugin.zip",
+      "version": 1,
+      "source": "http://www.ffxs8.com",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/ffxs8/icon.png",
+      "description": "Đọc truyện trên trang http://www.ffxs8.com",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+
+    {
+      "name": "haitang16",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/haitang16/plugin.zip",
+      "version": 2,
+      "source": "http://www.haitang16.com",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/haitang16/icon.png",
+      "description": "Đọc truyện trên trang http://www.haitang16.com",
+      "type": "chinese_novel",
+      "tag": "nsfw",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "txt520",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/txt520/plugin.zip",
+      "version": 2,
+      "source": "http://www.txt520.com",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/txt520/icon.png",
+      "description": "Đọc truyện trên trang http://www.txt520.com",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "piaoyuxuan",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/piaoyuxuan/plugin.zip",
+      "version": 2,
+      "source": "http://www.piaoyuxuan.com",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/piaoyuxuan/icon.png",
+      "description": "Đọc truyện trên trang http://www.piaoyuxuan.com",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+
+    {
+      "name": "jpxs123",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/jpxs123/plugin.zip",
+      "version": 2,
+      "source": "http://jpxs123.com",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/jpxs123/icon.png",
+      "description": "Đọc truyện trên trang http://jpxs123.com",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+
+    {
+      "name": "shumilou",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/shumilou/plugin.zip",
+      "version": 3,
+      "source": "http://www.shumilouxs.com",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/shumilou/icon.png",
+      "description": "Đọc truyện trên trang http://www.shumilouxs.com",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "Sfacg 💰",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/sfacg/plugin.zip",
+      "version": 2,
+      "source": "https://book.sfacg.com",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/sfacg/icon.png",
+      "description": "Đọc truyện trên trang https://book.sfacg.com",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "fuxsb 👨‍❤️‍👨👩‍❤️‍👩",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/fuxsb/plugin.zip",
+      "version": 5,
+      "source": "http://www.fuxsb.com",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/fuxsb/icon.png",
+      "description": "Đọc truyện trên trang http://www.fuxsb.com",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+
+    {
+      "name": "readcomiconline",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/readcomiconline/plugin.zip",
+      "version": 2,
+      "source": "https://readcomiconline.li",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/readcomiconline/icon.png",
+      "description": "Đọc truyện trên trang https://readcomiconline.li",
+      "type": "comic",
+      "locale": "en_US"
+    },
+    {
+      "name": "52shuku",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/52shuku/plugin.zip",
+      "version": 11,
+      "source": "https://www.52shuku.net",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/52shuku/icon.png",
+      "description": "Đọc truyện trên trang https://www.52shuku.net",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+
+    {
+      "name": "shencou 📖",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/shencou/plugin.zip",
+      "version": 1,
+      "source": "http://m.shencou.com",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/shencou/icon.png",
+      "description": "Đọc truyện trên trang http://m.shencou.com",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "masiro 📖🔑",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/masiro/plugin.zip",
+      "version": 2,
+      "source": "ttps://masiro.me",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/masiro/icon.png",
+      "description": "Đọc truyện trên trang https://masiro.me",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "yazhouse8",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/yazhouse8/plugin.zip",
+      "version": 1,
+      "source": "https://yazhouse8.com/article.php",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/yazhouse8/icon.png",
+      "description": "Đọc truyện trên trang https://yazhouse8.com/article.php",
+      "type": "chinese_novel",
+      "tag": "nsfw",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "sjks88",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/sjks88/plugin.zip",
+      "version": 1,
+      "source": "http://www.sjks88.com",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/sjks88/icon.png",
+      "description": "Đọc truyện trên trang http://www.sjks88.com",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+
+    {
+      "name": "powanjuan",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/powanjuan/plugin.zip",
+      "version": 1,
+      "source": "http://www.powanjuan.cc",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/powanjuan/icon.png",
+      "description": "Đọc truyện trên trang http://www.powanjuan.cc",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "aixdzs",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/aixdzs/plugin.zip",
+      "version": 1,
+      "source": "http://m.aixdzs.com",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/aixdzs/icon.png",
+      "description": "Đọc truyện trên trang http://m.aixdzs.com",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "po18gv",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/po18gv/plugin.zip",
+      "version": 1,
+      "source": "https://www.po18gv.vip",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/po18gv/icon.png",
+      "description": "Đọc truyện trên trang https://www.po18gv.vip",
+      "type": "chinese_novel",
+      "tag": "nsfw",
+      "locale": "zh_CN"
+    },
+
+    {
+      "name": "readwn",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/readwn/plugin.zip",
+      "version": 1,
+      "source": "https://www.readwn.com",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/readwn/icon.png",
+      "description": "Đọc truyện trên trang https://readwn.app",
+      "type": "novel",
+      "locale": "en_US"
+    },
+    {
+      "name": "html5.qq.com",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/html5qq/plugin.zip",
+      "version": 8,
+      "source": "https://bookshelf.html5.qq.com",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/html5qq/icon.png",
+      "description": "Đọc truyện trên trang https://bookshelf.html5.qq.com",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "Legado",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/legado/plugin.zip",
+      "version": 16,
+      "source": "https://github.com/gedoor/legado",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/legado/icon.png",
+      "description": "Đọc truyện qua app Legado",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+
+    {
+      "name": "po18",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/po18/plugin.zip",
+      "version": 1,
+      "source": "https://www.po18.tw",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/po18/icon.png",
+      "description": "Đọc truyện trên trang https://www.po18.tw",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "pixiv",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/pixiv/plugin.zip",
+      "version": 4,
+      "source": "https://www.pixiv.net/en/tags/%E4%B8%AD%E6%96%87/novels",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/pixiv/icon.png",
+      "description": "Đọc truyện trên trang https://www.pixiv.net",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "shuhaige",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/shuhaige/plugin.zip",
+      "version": 3,
+      "source": "https://www.shuhaige.net/",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/shuhaige/icon.png",
+      "description": "Đọc truyện trên trang https://www.shuhaige.net/",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "Elysia",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/elysia/plugin.zip",
+      "version": 8,
+      "source": "https://cwm.elysia.rip",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/elysia/icon.png",
+      "description": "Đọc truyện trên trang Elysia",
+      "type": "chinese_novel",
+      "locale": "zh_CN"
+    },
+    {
+      "name": "kkphim",
+      "author": "Moleys",
+      "path": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/kkphim/plugin.zip",
+      "version": 1,
+      "source": "https://kkphim.com",
+      "icon": "https://raw.githubusercontent.com/Moleys/vbook-ext/main/kkphim/icon.png",
+      "description": "Xem phim trên trang kkphim.com",
+      "type": "video",
+      "locale": "vi_VN"
+    }
+  ]
+}
+
